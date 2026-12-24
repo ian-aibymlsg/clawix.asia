@@ -23,7 +23,13 @@
   }
   nodes.forEach((node,i)=>node.onclick=()=>show(i))
   document.querySelector('#start').onclick=()=>show(0,true)
-  document.querySelector('.workspace a[href="#start"]').onclick=event=>{
+  function openQuestion() {
+    const target = document.getElementById(location.hash.slice(1))
+    if (target?.matches('.ask-list details')) target.open = true
+  }
+  openQuestion()
+  window.addEventListener('hashchange', openQuestion)
+  for (const link of document.querySelectorAll('a[href="#start"]')) link.onclick=event=>{
     event.preventDefault()
     show(0,true)
   }

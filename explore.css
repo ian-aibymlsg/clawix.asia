@@ -108,3 +108,23 @@
 .preview .onward a{border-radius:9px;padding:11px 16px;text-decoration:none;border:1px solid #6046ad}
 .preview .onward a:first-child{background:#6046ad;color:white}
 .preview .onward a:hover{text-decoration:underline}
+
+/* Ask Clawix */
+.explore .ask-jump{border:0;padding-inline:4px;color:var(--accent)}
+.ask{display:grid;grid-template-columns:1fr 2fr;gap:6vw;padding:clamp(42px,5vw,84px) var(--pad);background:linear-gradient(120deg,#eef7fa,#f3f0fb);scroll-margin-top:16px}
+.ask-intro p{max-width:26ch;margin-bottom:6px}
+.ask a{gap:8px;font-weight:600;color:#57379a;text-underline-offset:4px}
+.ask h2{margin:0;font-size:clamp(44px,5vw,82px)}
+.ask-list{border-block:1px solid #b9c8d6;min-width:0}
+.ask-list details+details{border-top:1px solid #c7d2df}
+.ask-list details{scroll-margin-top:24px}
+.ask-list summary{width:100%;justify-content:space-between;gap:12px;list-style:none;font-weight:600;font-size:clamp(17px,1.45vw,23px);padding:18px 0;line-height:1.4}
+.ask-list summary::-webkit-details-marker{display:none}
+.ask-list summary:after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(#6043a6 0 0) center/14px 2px no-repeat,linear-gradient(#6043a6 0 0) center/2px 14px no-repeat,#e1daf7}
+.ask-list [open] summary:after{background:linear-gradient(white 0 0) center/14px 2px no-repeat,#6043a6}
+.ask-list summary:hover,.ask-list [open] summary{color:#57379a}
+.ask-list details>div{padding:0 0 14px;max-width:66ch}
+.ask-list p{font:normal clamp(16px,1.22vw,20px)/1.6 system-ui;margin:0;color:#2d455c}
+.ask-list a{max-width:100%;margin-top:4px}
+.ask :focus-visible{outline:3px solid #6741bb;outline-offset:3px}
+@media(max-width:850px){.ask{grid-template-columns:1fr;gap:20px}.ask-intro p{max-width:none}.ask-list summary{padding:15px 0}}

@@ -22,7 +22,7 @@
     <h1>Bring AI into the team.</h1>
     <p>Clawix is a self-hosted platform for coordinating AI agents. Teams can assign roles, set usage budgets and review activity logs.</p>
     <i>Start with one workflow. Learn together. Grow at your own pace.</i>
-    <div class="links"><button id="start">Explore a workflow</button><a href="https://github.com/ClawixAI/clawix">View on GitHub</a></div></div>
+    <div class="links"><button id="start">Explore a workflow</button><a href="https://github.com/ClawixAI/clawix">View on GitHub</a><a class="ask-jump" href="#ask-clawix">Ask Clawix ↓</a></div></div>
     <section class="ocean diagram"><h2>Illustrative workflow</h2>
     <div class="nodes"><button aria-pressed="false" data-number="1" data-step="0" aria-controls="example">
         <span aria-hidden="true"><svg viewBox="0 0 44 28"><circle cx="13" cy="8" r="6"/><circle cx="31" cy="8" r="6"/><path d="M3 26Q13 4 23 26M21 26Q31 4 41 26"/></svg></span>Your team</button><button aria-pressed="false" data-number="2" data-step="1" aria-controls="example">
@@ -44,8 +44,37 @@
         <span><strong>Scoped memory</strong>Private, team and organisation-wide context.</span></summary><p>Organise persistent context into private, group and organisation levels. Select the scope suited to the work, and test that access is configured as intended.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><path d="M42 12H62L79 35H110M42 58H62L79 35H42"/><rect x="18" y="3" width="25" height="18" rx="5"/><rect x="18" y="26" width="25" height="18" rx="5"/><rect x="18" y="49" width="25" height="18" rx="5"/><image href="../assets/guide.webp" x="89" y="6" width="58" height="58"/></svg>
         <span><strong>Model flexibility</strong>Choose supported AI models and endpoints.</span></summary><p>Configure supported providers such as Anthropic and OpenAI, or a compatible custom endpoint. A self-hosted platform can still send data to a hosted model configured by the user. Select providers, data handling and costs carefully.</p></details><details><summary><svg aria-hidden="true" viewBox="0 0 150 70"><path d="M62 35H89L82 28M89 35L82 42"/><rect x="98" y="9" width="40" height="52" rx="6"/><path d="M106 33l8 8 16-17"/><rect x="10" y="12" width="20" height="20" rx="5"/><rect x="10" y="38" width="20" height="20" rx="5"/><rect x="35" y="12" width="20" height="20" rx="5"/><rect x="35" y="38" width="20" height="20" rx="5"/></svg>
         <span><strong>Extensible skills</strong>Add tools and define approval workflows.</span></summary><p>Extend agents with modular tools or custom skills, and configure approval workflows for supported operations. Review tool access and permissions before use.</p></details></div>
-    <div class="closing"><i>Open-source. Self-hosted. Built for teams.</i> <a href="https://github.com/ClawixAI/clawix#readme">Explore the documentation →</a></div>
+    <div class="closing"><i>Self-hosted. Built for teams.</i> <a href="https://github.com/ClawixAI/clawix#readme">Explore the documentation →</a></div>
     <div class="install"><a href="https://github.com/ClawixAI/clawix#quick-start">Quick Start</a> <span>Installation requires compatible hardware, a runtime and model credentials. Hosting and model providers may charge fees.</span></div></section>
+    <section class="ask" id="ask-clawix" aria-labelledby="ask-title" tabindex="-1">
+        <div class="ask-intro"><h2 id="ask-title">Ask Clawix</h2>
+        <p>Have a question about using Clawix with your team?</p>
+        <a href="../contact/">Talk to us <span aria-hidden="true">→</span></a></div>
+        <div class="ask-list"><details id="ask-what-is-clawix" open>
+        <summary>What is Clawix?</summary>
+        <div><p>Clawix is a self-hosted platform for coordinating AI agents. Teams can assign roles, set usage budgets and review activity logs.</p><a href="#capabilities">Explore the six capabilities <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-who-is-it-for">
+        <summary>Who is Clawix for?</summary>
+        <div><p>Clawix is for teams that want to run AI agents on infrastructure they manage. A good first project is a recurring task with a clear handoff, such as turning research notes into a weekly briefing.</p><a href="../reflections/learning-to-work-together/">Read “Learning to work together” <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-chatbots">
+        <summary>How does Clawix differ from a chatbot?</summary>
+        <div><p>A chatbot gives you a way to talk to an AI. Clawix coordinates the work behind a conversation. For example, one request can involve a researcher, a writer and a reviewer, each with a different task.</p><a href="https://github.com/ClawixAI/clawix#readme">See how Clawix works on GitHub <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-teamwork">
+        <summary>How do the agents work together?</summary>
+        <div><p>A coordinator assigns tasks and sets their order. In the simulated briefing, a research agent organises the notes, a drafting agent uses those notes and a review agent checks the draft against them.</p><a href="#start">Try the simulated workflow <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-human-review">
+        <summary>Where does a person step in?</summary>
+        <div><p>Your team chooses the goal, the sources and which decisions need approval. In the briefing example, a person reviews the draft before using it. For a real workflow, configure and test the approval step before giving an agent authority to act.</p><a href="../reflections/when-capability-grows-responsibility-follows/">Read about responsibility and AI <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-self-hosting">
+        <summary>Can I host Clawix myself?</summary>
+        <div><p>Yes. You run Clawix on your own infrastructure using Docker. You can connect a supported model provider or a compatible local endpoint. If you use an external provider, requests may leave your infrastructure and usage fees may apply.</p><a href="https://github.com/ClawixAI/clawix#quick-start">Check the installation requirements <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-ownership">
+        <summary>Who owns Clawix?</summary>
+        <div><p>Clawix is owned by AIbyML SG Pte Ltd. The official project repository is ClawixAI/clawix on GitHub.</p><a href="https://github.com/ClawixAI/clawix">Visit the official repository <span aria-hidden="true">→</span></a></div>
+        </details><details id="ask-getting-started">
+        <summary>How do I get started?</summary>
+        <div><p>Start with the simulated briefing on this page. It needs no installation. When you are ready to run Clawix, follow the Quick Start guide and try one small workflow with sample data before using real team information.</p><a href="https://github.com/ClawixAI/clawix#quick-start">Open the Quick Start guide <span aria-hidden="true">→</span></a></div>
+        </details></div></section>
     <section class="workspace"><div class="label">Product exploration</div><h2>Step inside Clawix.</h2>
     <p>Explore the interface in a separate demo workspace, using sample data.</p>
 
