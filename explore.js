@@ -23,12 +23,13 @@
   }
   nodes.forEach((node,i)=>node.onclick=()=>show(i))
   document.querySelector('#start').onclick=()=>show(0,true)
-  function openQuestion() {
+  function openSection() {
     const target = document.getElementById(location.hash.slice(1))
-    if (target?.matches('.ask-list details')) target.open = true
+    if (target?.matches('.ask-list details, #governance')) target.open = true
+    if (target?.id === 'briefing') show(0)
   }
-  openQuestion()
-  window.addEventListener('hashchange', openQuestion)
+  openSection()
+  window.addEventListener('hashchange', openSection)
   for (const link of document.querySelectorAll('a[href="#start"]')) link.onclick=event=>{
     event.preventDefault()
     show(0,true)

@@ -75,3 +75,11 @@ aside small{display:block;color:#4b5e73;margin-top:5px}
 .prose strong{display:block;color:#56379b;border-left:3px solid #9278d3;padding-left:1em;margin:1.4em 0;font-weight:bold}
 .reading-note .activity{padding-block:1em;border-top:1px solid #ccd3e0}
 @media(max-width:500px){.activity a{display:flex;width:fit-content;margin-left:0}}
+
+.related{background:linear-gradient(115deg,#edf7f8,#f2effc);border-radius:16px;padding:0 clamp(16px,3vw,28px);margin-top:1em}
+.related a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;padding:20px 0;color:#142e48;text-decoration:none;font:normal clamp(21px,1.8vw,27px)/1.23 Georgia,serif}
+.related a+a{border-top:1px solid #c7d3df}
+.related small{display:block;color:#584596;letter-spacing:.11em;text-transform:uppercase;font:600 12px/1.5 system-ui;margin-bottom:5px}
+.related [aria-hidden]{font:24px system-ui;color:#6045a5}
+.related a:is(:hover,:focus-visible){color:#6045a5;text-decoration:underline;text-underline-offset:4px}
+.reading-note .related+.onward{border:0;margin:0;justify-content:center}
