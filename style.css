@@ -123,3 +123,4 @@ footer .ownership a{justify-self:end}
 #detail:focus{outline-offset:3px}
 @media(max-width:550px){.onward{flex-direction:column;gap:2px}}
 .explore .workspace button:disabled,.journal aside button:disabled{background:#e4e7ef;color:#475772;opacity:1;border:1px solid #c5cede;cursor:not-allowed}
+footer .tour-link{display:block;width:fit-content;margin-top:.55rem;color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:.22em}
