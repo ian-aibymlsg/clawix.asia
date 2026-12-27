@@ -128,3 +128,21 @@
 .ask-list a{max-width:100%;margin-top:4px}
 .ask :focus-visible{outline:3px solid #6741bb;outline-offset:3px}
 @media(max-width:850px){.ask{grid-template-columns:1fr;gap:20px}.ask-intro p{max-width:none}.ask-list summary{padding:15px 0}}
+
+/* Ask Clawix topic index and answer groups */
+.ask .ask-list{border:0}
+.ask .ask-list h3{scroll-margin-top:24px;padding:14px 0;border-bottom:1px solid #aebfd2;margin:0;color:#253956}
+.ask .ask-list h3:not(:first-child){margin-top:28px}
+.ask .ask-topics{display:grid;gap:0;justify-items:start;margin:18px 0;border-block:1px solid #bdccdb;padding:6px 0}
+.ask .ask-topics a{font-size:16px;text-align:left;justify-content:start}
+.ask .ask-topics a::before{content:"↓";color:#765ba9}
+.ask .ask-return{font-size:14px}
+.ask-sources{display:flex;flex-wrap:wrap;gap:0 20px}
+.ask-list p a{display:inline;min-height:0}
+@media(min-width:1000px) and (min-height:680px){
+ .ask-intro{position:sticky;top:32px;align-self:start}
+}
+@media(max-width:640px){
+ .ask .ask-topics{margin:10px 0}
+ .ask .ask-list h3:not(:first-child){margin-top:14px}
+}
