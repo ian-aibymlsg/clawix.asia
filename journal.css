@@ -83,3 +83,10 @@ aside small{display:block;color:#4b5e73;margin-top:5px}
 .related [aria-hidden]{font:24px system-ui;color:#6045a5}
 .related a:is(:hover,:focus-visible){color:#6045a5;text-decoration:underline;text-underline-offset:4px}
 .reading-note .related+.onward{border:0;margin:0;justify-content:center}
+
+.journal .mast{grid-template-columns:minmax(0,1fr)}
+.email-signup{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;max-width:46rem;margin:1.5rem 0;padding-top:1rem;border-top:1px solid #bac4da;font-size:15px}
+.email-signup p{margin:.5em 0 0}
+.email-signup .kit-embed{min-width:0}
+.email-signup .linkedin-option{margin-top:.8em}
+.linkedin-option a{color:#5b458f;text-decoration:underline;text-underline-offset:.18em}
